@@ -1,13 +1,13 @@
 Name:		nagiosgraph
-Version:	1.4.3
-Release:	5
+Version:	1.5.2
+Release:	1
 Summary:	Visualization addon for nagios
 License:	GPL
 Group:		Networking/WWW
 URL:		https://nagiosgraph.sourceforge.net
 Source:     http://downloads.sourceforge.net/nagiosgraph/%{name}-%{version}.tar.gz
-Patch:      nagiosgraph-1.4.3-fhs.patch
-Requires:   nagios
+Patch0:		nagiosgraph-1.5.2-fhs.patch
+Requires:	nagios
 BuildArch:	noarch
 
 %description
@@ -16,7 +16,7 @@ rrd format, and displays the resulting graphs via cgi.
 
 %prep
 %setup -q -n %{name}-%{version}
-%patch -p 1
+%patch -P0 -p1
 
 %build
 

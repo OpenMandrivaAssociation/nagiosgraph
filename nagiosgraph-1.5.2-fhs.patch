@@ -1,0 +1,141 @@
+diff -Naur -x '*~' -x '*.orig' nagiosgraph-1.5.2/cgi/export.cgi nagiosgraph-1.5.2-fhs/cgi/export.cgi
+--- nagiosgraph-1.5.2/cgi/export.cgi	2013-06-12 00:09:56.000000000 +0200
++++ nagiosgraph-1.5.2-fhs/cgi/export.cgi	2026-08-02 23:21:52.131482056 +0200
+@@ -9,7 +9,7 @@
+ ## no critic (ProhibitPostfixControls)
+ 
+ # ngshared.pm and configuration files must be in this directory:
+-use lib '/opt/nagiosgraph/etc';
++use lib '/usr/share/nagiosgraph/lib';
+ 
+ use ngshared;
+ use English qw(-no_match_vars);
+diff -Naur -x '*~' -x '*.orig' nagiosgraph-1.5.2/cgi/show.cgi nagiosgraph-1.5.2-fhs/cgi/show.cgi
+--- nagiosgraph-1.5.2/cgi/show.cgi	2013-06-12 00:09:56.000000000 +0200
++++ nagiosgraph-1.5.2-fhs/cgi/show.cgi	2026-08-02 23:21:52.132420848 +0200
+@@ -7,7 +7,7 @@
+ # Author:  (c) 2010 Matthew Wall
+ 
+ # The configuration file and ngshared.pm must be in this directory:
+-use lib '/opt/nagiosgraph/etc';
++use lib '/usr/share/nagiosgraph/lib';
+ 
+ use ngshared;
+ use English qw(-no_match_vars);
+diff -Naur -x '*~' -x '*.orig' nagiosgraph-1.5.2/cgi/showconfig.cgi nagiosgraph-1.5.2-fhs/cgi/showconfig.cgi
+--- nagiosgraph-1.5.2/cgi/showconfig.cgi	2013-06-12 00:09:56.000000000 +0200
++++ nagiosgraph-1.5.2-fhs/cgi/showconfig.cgi	2026-08-02 23:21:52.133329530 +0200
+@@ -9,7 +9,7 @@
+ ## no critic (ProhibitPackageVars)
+ 
+ # The configuration file and ngshared.pm must be in this directory:
+-use lib '/opt/nagiosgraph/etc';
++use lib '/usr/share/nagiosgraph/lib';
+ 
+ use POSIX;
+ use English qw(-no_match_vars);
+diff -Naur -x '*~' -x '*.orig' nagiosgraph-1.5.2/cgi/showgraph.cgi nagiosgraph-1.5.2-fhs/cgi/showgraph.cgi
+--- nagiosgraph-1.5.2/cgi/showgraph.cgi	2013-06-12 00:09:56.000000000 +0200
++++ nagiosgraph-1.5.2-fhs/cgi/showgraph.cgi	2026-08-02 23:21:52.134237741 +0200
+@@ -7,7 +7,7 @@
+ # Author:  (c) 2010 Matthew Wall
+ 
+ # The configuration file and ngshared.pm must be in this directory:
+-use lib '/opt/nagiosgraph/etc';
++use lib '/usr/share/nagiosgraph/lib';
+ 
+ use ngshared;
+ use RRDs;
+diff -Naur -x '*~' -x '*.orig' nagiosgraph-1.5.2/cgi/showgroup.cgi nagiosgraph-1.5.2-fhs/cgi/showgroup.cgi
+--- nagiosgraph-1.5.2/cgi/showgroup.cgi	2013-06-12 00:09:56.000000000 +0200
++++ nagiosgraph-1.5.2-fhs/cgi/showgroup.cgi	2026-08-02 23:21:52.135085352 +0200
+@@ -8,7 +8,7 @@
+ # Author:  (c) 2010 Matthew Wall
+ 
+ # The configuration file and ngshared.pm must be in this directory:
+-use lib '/opt/nagiosgraph/etc';
++use lib '/usr/share/nagiosgraph/lib';
+ 
+ use ngshared;
+ use English qw(-no_match_vars);
+diff -Naur -x '*~' -x '*.orig' nagiosgraph-1.5.2/cgi/showhost.cgi nagiosgraph-1.5.2-fhs/cgi/showhost.cgi
+--- nagiosgraph-1.5.2/cgi/showhost.cgi	2013-06-12 00:09:56.000000000 +0200
++++ nagiosgraph-1.5.2-fhs/cgi/showhost.cgi	2026-08-02 23:21:52.135870922 +0200
+@@ -8,7 +8,7 @@
+ # Author:  (c) 2010 Matthew Wall
+ 
+ # The configuration file and ngshared.pm must be in this directory:
+-use lib '/opt/nagiosgraph/etc';
++use lib '/usr/share/nagiosgraph/lib';
+ 
+ use ngshared;
+ use English qw(-no_match_vars);
+diff -Naur -x '*~' -x '*.orig' nagiosgraph-1.5.2/cgi/showservice.cgi nagiosgraph-1.5.2-fhs/cgi/showservice.cgi
+--- nagiosgraph-1.5.2/cgi/showservice.cgi	2013-06-12 00:09:56.000000000 +0200
++++ nagiosgraph-1.5.2-fhs/cgi/showservice.cgi	2026-08-02 23:21:52.136678102 +0200
+@@ -8,7 +8,7 @@
+ # Author:  (c) 2010 Matthew Wall
+ 
+ # The configuration file and ngshared.pm must be in this directory:
+-use lib '/opt/nagiosgraph/etc';
++use lib '/usr/share/nagiosgraph/lib';
+ 
+ use ngshared;
+ use English qw(-no_match_vars);
+diff -Naur -x '*~' -x '*.orig' nagiosgraph-1.5.2/cgi/testcolor.cgi nagiosgraph-1.5.2-fhs/cgi/testcolor.cgi
+--- nagiosgraph-1.5.2/cgi/testcolor.cgi	2013-06-12 00:09:56.000000000 +0200
++++ nagiosgraph-1.5.2-fhs/cgi/testcolor.cgi	2026-08-02 23:21:52.137571944 +0200
+@@ -9,7 +9,7 @@
+ ## no critic (ProhibitConstantPragma)
+ 
+ # The configuration file and ngshared.pm must be in this directory:
+-use lib '/opt/nagiosgraph/etc';
++use lib '/usr/share/nagiosgraph/lib';
+ 
+ use ngshared;
+ use English qw(-no_match_vars);
+diff -Naur -x '*~' -x '*.orig' nagiosgraph-1.5.2/etc/nagiosgraph.conf nagiosgraph-1.5.2-fhs/etc/nagiosgraph.conf
+--- nagiosgraph-1.5.2/etc/nagiosgraph.conf	2013-06-12 00:09:56.000000000 +0200
++++ nagiosgraph-1.5.2-fhs/etc/nagiosgraph.conf	2026-08-02 23:21:52.139559589 +0200
+@@ -17,7 +17,7 @@
+ perflog = /var/nagios/perfdata.log
+ 
+ # Directory in which to store RRD files
+-rrddir = /var/nagiosgraph/rrd
++rrddir = /var/lib/nagiosgraph
+ 
+ # File containing regular expressions to identify service and perf data
+ mapfile = /etc/nagiosgraph/map
+diff -Naur -x '*~' -x '*.orig' nagiosgraph-1.5.2/etc/ngshared.pm nagiosgraph-1.5.2-fhs/etc/ngshared.pm
+--- nagiosgraph-1.5.2/etc/ngshared.pm	2014-09-13 20:54:48.000000000 +0200
++++ nagiosgraph-1.5.2-fhs/etc/ngshared.pm	2026-08-02 23:21:52.155069029 +0200
+@@ -799,7 +799,7 @@
+ sub readconfig {
+     my ($app, $logid, $cfgfn) = @_;
+     if (! $logid) { $logid = 'logfile'; }
+-    if (! $cfgfn) { $cfgfn = $INC[0] . q(/) . $CFGNAME; }
++    if (! $cfgfn) { $cfgfn = "/etc/$CFGNAME"; }
+ 
+     my $debug = 0; # set this higher to debug config file parsing
+     my $errstr = readfile($cfgfn, \%Config, $debug);
+diff -Naur -x '*~' -x '*.orig' nagiosgraph-1.5.2/examples/insert.sh nagiosgraph-1.5.2-fhs/examples/insert.sh
+--- nagiosgraph-1.5.2/examples/insert.sh	2013-06-12 00:09:56.000000000 +0200
++++ nagiosgraph-1.5.2-fhs/examples/insert.sh	2026-08-02 23:21:58.835205741 +0200
+@@ -11,4 +11,4 @@
+ #    command_line    /usr/local/lib/nagios/insert.sh "$LASTSERVICECHECK$||$HOSTNAME$||$SERVICEDESC$||$SERVICEOUTPUT$||$SERVICEPERFDATA$"
+ #}
+ 
+-/usr/bin/perl /usr/local/lib/nagios/insert.pl "$*"
++/usr/bin/perl /usr/share/nagiosgraph/bin/insert.pl "$*"
+diff -Naur -x '*~' -x '*.orig' nagiosgraph-1.5.2/lib/insert.pl nagiosgraph-1.5.2-fhs/lib/insert.pl
+--- nagiosgraph-1.5.2/lib/insert.pl	2013-06-12 00:09:56.000000000 +0200
++++ nagiosgraph-1.5.2-fhs/lib/insert.pl	2026-08-02 23:21:52.138573077 +0200
+@@ -36,7 +36,7 @@
+ # to the nagiosgraph log file.
+ 
+ # The configuration file and ngshared.pm must be in this directory:
+-use lib '/opt/nagiosgraph/etc';
++use lib '/usr/share/nagiosgraph/lib';
+ 
+ use ngshared;
+ use strict;
