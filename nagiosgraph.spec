@@ -4,7 +4,7 @@ Release:	1
 Summary:	Visualization addon for nagios
 License:	GPL
 Group:		Networking/WWW
-URL:		https://nagiosgraph.sourceforge.net
+URL:		https://nagiosgraph.sourceforge.net/
 Source:     http://downloads.sourceforge.net/nagiosgraph/%{name}-%{version}.tar.gz
 Patch0:		nagiosgraph-1.5.2-fhs.patch
 Requires:	nagios
